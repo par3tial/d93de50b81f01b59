@@ -1,0 +1,493 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show_Title,Arial,24,&H00CD9612,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,8,0010,0010,0010,1
+Style: Show_Title_Border,Arial,24,&HFFCD9612,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,3,3,0,8,0010,0010,0010,1
+Style: Ep_Title,Times New Roman,18,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,-1,0,0,0,100,100,0,0,1,1,1,3,0010,0040,0050,1
+Style: Next_Ep_Title,Times New Roman,26,&H000D165E,&H000000FF,&H00C6E2E4,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,2,0010,0010,0110,1
+Style: sign_1407_3_Tokyo__Present_D,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0090,1
+Style: Signs_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_4961_43_It_hurts,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0010,0010,0000,1
+Style: sign_5362_56_Pain_Nullificati,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0218,0218,0000,1
+Style: sign_5389_57__Acquired_,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0124,1
+Style: sign_5406_61_Pain,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00140A1A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,4,0060,0522,0000,1
+Style: sign_5406_62_Nullification,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00140A1A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,6,0525,0030,0000,1
+Style: sign_5421_60_Creating_a_body_,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0190,0190,0000,1
+Style: sign_5820_68_Heat_Resistance_,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0080,0400,0155,1
+Style: sign_5820_69_Cold_Resistance,Times New Roman,20,&H00DEDCC4,&H000000FF,&H00400708,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0402,0083,0155,1
+Style: sign_5879_71_Thermal_Fluctuat,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0060,1
+Style: sign_6524_80_Consistency_not_,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00321C1C,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0074,0074,0110,1
+Style: sign_6547_86_Employing_Altern,Arial,20,&H00495962,&H000000FF,&H00B7DFE7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0173,0173,0235,1
+Style: sign_6571_89_Electric_Current,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00241513,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0159,0159,0000,1
+Style: sign_7648_110_Unique_Skill_Pre,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0152,1
+Style: sign_8749_130_Episode_1__The_S,Times New Roman,18,&H00FFFFFF,&H000000FF,&HB4000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,3,0268,0040,0050,1
+Style: sign_10188_148_Rock,Times New Roman,26,&H00E5F1F0,&H000000FF,&H00160D07,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0329,0245,0180,1
+Style: sign_10805_158_Plant,Times New Roman,24,&H00A8AF72,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0141,0436,0162,1
+Style: sign_10805_159_Intake,Times New Roman,16,&H00ADAB88,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0136,0453,0072,1
+Style: sign_10812_160_Disappear,Times New Roman,18,&H00CCE4E7,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0467,0083,0192,1
+Style: sign_10805_161_Surge,Times New Roman,24,&H0061D077,&H000000FF,&H00A7D648,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0546,0026,0158,1
+Style: sign_12076_176_Manly,Times New Roman,26,&H0004058B,&H000000FF,&H0071B7E4,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0507,0050,0183,1
+Style: sign_12107_177__Self_proclaimed,Times New Roman,22,&H00EBEFFA,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0406,0048,0104,1
+Style: sign_14133_210_Mimicry_Skill,Times New Roman,24,&H00BCDB99,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0100,1
+Style: absorb,Times New Roman,24,&H00BCDB99,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0100,1
+Style: sign_14850_224_Hipokute_Herbs,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0161,0323,0138,1
+Style: sign_14884_226_A_valuable_herb_,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0145,0305,0182,1
+Style: sign_15043_228_Magicules,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0429,0093,0118,1
+Style: sign_15070_232_Magicules_A_spec,Times New Roman,24,&H00BAC1BF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0079,0079,0150,1
+Style: sign_15241_235_Magical_Beings,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0253,0253,0000,1
+Style: sign_15241_236_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0290,0290,0115,1
+Style: sign_15241_237_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0387,0193,0155,1
+Style: sign_15241_238_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0193,0387,0155,1
+Style: sign_15241_241_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0386,0194,0155,1
+Style: sign_15241_240_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0290,0290,0115,1
+Style: sign_15241_239_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0195,0385,0155,1
+Style: sign_15787_250_Affirmative,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0421,0083,0110,1
+Style: sign_16029_256_Potion,Times New Roman,20,&H0092D877,&H000000FF,&H00EFFFE8,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0290,0290,0020,1
+Style: sign_16473_262_Magistone_Ore,Times New Roman,18,&H00E5F1F0,&H000000FF,&H00160D07,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0466,0082,0160,1
+Style: sign_18051_283_____Water_Pressu,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0124,0132,0020,1
+Style: sign_18631_292_Notice_Physical_,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0224,0224,0000,1
+Style: sign_18685_294_Species_Skill_Se,Times New Roman,18,&H00000000,&H000000FF,&H00DEE7EC,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0242,0242,0000,1
+Style: sign_22511_349_Extra_,Times New Roman,28,&H00BAD5D8,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0273,0273,0090,1
+Style: sign_22562_351_Magic_Sense,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00714811,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0266,0266,0000,1
+Style: sign_22696_353_Would_you_like_t,Times New Roman,18,&H00C1D5DA,&H000000FF,&H007B6137,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0164,0164,0136,1
+Style: sign_27703_419_____Absolute_Sev,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,0172,0172,0040,1
+Style: sign_27841_421_Unlimited_Impris,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,0175,0175,0010,1
+Style: sign_28058_425_Summon,Times New Roman,24,&H00FFFFFF,&H000000FF,&H004E2611,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,0426,0109,0147,1
+Style: sign_31457_472___Never_attempt_,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,1,1,1,2,0210,0220,0080,1
+Style: sign_33977_476_Meeting_the_Gobl,Times New Roman,26,&H00000000,&H000000FF,&H00DDE6EB,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,0199,0199,0110,1
+Style: sign_6555_88_Employing_Altern,Arial,20,&H00664C4D,&H000000FF,&H00E9F5F7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0173,0173,0235,1
+Style: sign_8118_119_Sage_will_transf,Times New Roman,24,&H004B4447,&H000000FF,&H00D9E4E5,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0163,0163,0000,1
+Style: sign_18521_288_Pain_Nullificati,Times New Roman,18,&H00000000,&H000000FF,&H00060098,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0243,0243,0000,1
+Style: sign_18533_289_Pain_Nullificati,Times New Roman,18,&H00000000,&H000000FF,&H00DCE8E8,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0243,0243,0000,1
+Style: sign_16480_202_Mimic_Black_Serp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0197,0197,0105,1
+Style: sign_2170_2_The_Ameldo_River,Times New Roman,20,&H00000000,&H000000FF,&H0093D2DC,&H3C000000,-1,0,0,0,100,100,0,0,3,4,2,2,0010,0010,0100,1
+Style: sign_17935_188_Barren_Lands,Times New Roman,12,&H000C203A,&H000000FF,&H004993AA,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,0010,0010,0171,1
+Style: sign_18332_205_Leader_of_the_Fr,Times New Roman,14,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0153,0153,0080,1
+Style: sign_31616_375_Charybdis,Times New Roman,28,&H00FFFFFF,&H000000FF,&H50000000,&H50000000,-1,0,0,0,100,100,0,0,1,1,2,2,0248,0248,0144,1
+Style: sign_20685_232_Sirius,Arial,18,&H00FFFFFF,&H000000FF,&H00351B9E,&H002E339B,-1,0,0,0,100,100,0,0,1,2,1,8,0339,0244,0088,1
+Style: sign_20679_220_Sirius,Arial,20,&H00FFFFFF,&H000000FF,&H006B97A9,&H006696A7,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_20679_221_Altair__A_Record,Times New Roman,20,&H00333939,&H000000FF,&H00FCFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,1
+Style: sign_17319_145_Use_unique_skill,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0179,0179,0150,1
+Style: sign_33781_381_Preview,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H50000000,0,0,0,0,100,100,0,0,1,0,0,8,0045,0505,0065,1
+Style: sign_6095_39_Fire_Awareness,Times New Roman,18,&H00333B39,&H000000FF,&H00F0F7F6,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0256,0256,0018,1
+Style: sign_26561_280_That_Time_I_Got_,Arial,6,&H00C78819,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,9,0116,0353,0136,1
+Style: sign_200_2_Demon_Guy_Crimso(blur2),Times New Roman,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,2,0010,0010,0105,1
+Style: sign_30547_367_Answer,Times New Roman,40,&H00000049,&H000000FF,&H00B8CFE0,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0245,0245,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.95,0:00:04.47,Main,Soka,0000,0000,0000,,All right, the time has come!
+Dialogue: 0,0:00:04.47,0:00:09.02,Main,Soka,0000,0000,0000,,I now bring you the final event of the \Nthird day of our Nation's Opening Festival!
+Dialogue: 0,0:00:09.02,0:00:11.74,Main,Mjöllmile,0000,0000,0000,,What we're about \Nto show you a small part of
+Dialogue: 0,0:00:11.74,0:00:16.30,Main,Mjöllmile,0000,0000,0000,,is Tempest's very own impregnable dungeon!
+Dialogue: 0,0:00:17.07,0:00:17.95,Main,Ramiris,0000,0000,0000,,Behold!
+Dialogue: 0,0:00:27.01,0:00:31.72,Main,Mjöllmile,0000,0000,0000,,His Majesty Demon Lord Rimuru has unleashed \Nthis ultimate challenge upon adventurers!
+Dialogue: 0,0:00:31.72,0:00:36.01,Main,Mjöllmile,0000,0000,0000,,Will anyone succeed in conquering it?!
+Dialogue: 0,0:00:36.46,0:00:39.80,Italics,Rimuru,0000,0000,0000,,This thing is gonna be the focal point \Nof our national operations from now on.
+Dialogue: 0,0:00:40.06,0:00:41.23,Italics,Rimuru,0000,0000,0000,,I'm counting on you.
+Dialogue: 0,0:01:45.58,0:01:50.21,Show_Title,Title,0000,0000,0000,,{\fad(2500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
+Dialogue: 0,0:02:12.64,0:02:16.12,Main - Top,Soka,0000,0000,0000,,Now, let's waste no time \Nmeeting our challengers!
+Dialogue: 0,0:02:12.82,0:02:17.49,Ep_Title,Title,0000,0000,0000,,{\fad(1325,500)}Episode 71: The Labyrinth Is Opened
+Dialogue: 0,0:02:16.32,0:02:20.92,Main - Top,Soka,0000,0000,0000,,First up is Team Great Lightning, \Nlet by the warrior Basson!
+Dialogue: 0,0:02:20.92,0:02:24.68,Main,Basson,0000,0000,0000,,We're not gonna let you fool us \Ninto being intimidated!
+Dialogue: 0,0:02:24.68,0:02:27.67,Main,LightningA,0000,0000,0000,,Yeah! What Basson said!
+Dialogue: 0,0:02:28.78,0:02:31.51,Main,Gomez,0000,0000,0000,,I can't have you forgetting about me, now.
+Dialogue: 0,0:02:31.51,0:02:33.43,Main,Basson,0000,0000,0000,,Don't talk like that, Gomez!
+Dialogue: 0,0:02:33.43,0:02:36.30,Main,Basson,0000,0000,0000,,These guys have acknowledged \Nyour strength, too.
+Dialogue: 0,0:02:36.30,0:02:38.28,Main,Basson,0000,0000,0000,,So long as you and I are teamed up,
+Dialogue: 0,0:02:38.28,0:02:41.25,Main,Basson,0000,0000,0000,,our party, Great Lightning, is unbeatable!
+Dialogue: 0,0:02:41.72,0:02:43.24,Main,Rimuru,0000,0000,0000,,Who the heck are those guys?
+Dialogue: 0,0:02:43.66,0:02:45.64,Main,Rimuru,0000,0000,0000,,Well, they sound fun, so whatever.
+Dialogue: 0,0:02:46.04,0:02:51.84,Main,Soka,0000,0000,0000,,Next up, your very own friendly \Ntrio of Eren, Kaval, and Gido!
+Dialogue: 0,0:02:51.84,0:02:53.80,Main,Gido,0000,0000,0000,,We're really doin' this?
+Dialogue: 0,0:02:54.29,0:02:56.03,Main,Eren,0000,0000,0000,,Of course we are!
+Dialogue: 0,0:02:56.03,0:02:58.60,Main,Eren,0000,0000,0000,,We haven't done any \Nadventuring at all lately!
+Dialogue: 0,0:02:58.60,0:03:00.52,Main,Eren,0000,0000,0000,,I've been waiting for this day!
+Dialogue: 0,0:03:00.52,0:03:05.23,Main,Kaval,0000,0000,0000,,Just so I know... as the party leader, \Ndo I have any say here?
+Dialogue: 0,0:03:05.23,0:03:06.03,Main,Kaval,0000,0000,0000,,I do, right?
+Dialogue: 0,0:03:06.03,0:03:09.46,Main,Eren,0000,0000,0000,,Of course you don't! \NThis decision's already made!
+Dialogue: 0,0:03:09.64,0:03:11.66,Main,Erald,0000,0000,0000,,Eren, my baby!
+Dialogue: 0,0:03:11.66,0:03:13.79,Main,Erald,0000,0000,0000,,You said you were coming back home!
+Dialogue: 0,0:03:14.20,0:03:15.14,Main,Elmesia,0000,0000,0000,,Be quiet.
+Dialogue: 0,0:03:16.56,0:03:18.80,Main,Rimuru,0000,0000,0000,,I wasn't expecting Eren and her buddies.
+Dialogue: 0,0:03:19.11,0:03:22.10,Main,Soka,0000,0000,0000,,And our third party needs no introduction!
+Dialogue: 0,0:03:22.10,0:03:25.81,Main,Soka,0000,0000,0000,,The Lightspeed Hero, \NMasayuki, and his companions!
+Dialogue: 0,0:03:25.81,0:03:34.95,Main - Top,Crowd,0000,0000,0000,,Masayuki! Masayuki! Masayuki!
+Dialogue: 0,0:03:26.03,0:03:29.56,Main,Soka,0000,0000,0000,,Will they write yet another legend \Nfollowing their showing in the tournament?
+Dialogue: 0,0:03:31.84,0:03:34.94,Main,Rimuru,0000,0000,0000,,Good. Looks like he \Nconvinced his partymates.
+Dialogue: 0,0:03:35.34,0:03:36.74,Main,Benimaru,0000,0000,0000,,Will they be all right?
+Dialogue: 0,0:03:36.97,0:03:39.00,Main,Rimuru,0000,0000,0000,,I gave him a map that'll lead them partway.
+Dialogue: 0,0:03:39.00,0:03:41.57,Main,Rimuru,0000,0000,0000,,They should be great \Nfor promoting the dungeon.
+Dialogue: 0,0:03:41.86,0:03:44.07,Main,Soka,0000,0000,0000,,And now, let's get started!
+Dialogue: 0,0:03:44.07,0:03:45.15,Main,Gaiye,0000,0000,0000,,Hold it!
+Dialogue: 0,0:03:47.72,0:03:49.37,Main,Gaiye,0000,0000,0000,,I will take part in this, as well.
+Dialogue: 0,0:03:53.12,0:03:57.17,Main,Gaiye,0000,0000,0000,,You had some nerve, trapping me \Nwith your stupid bluffs and trickery.
+Dialogue: 0,0:03:57.40,0:03:59.55,Main,Rimuru,0000,0000,0000,,Ugh, him again?
+Dialogue: 0,0:04:01.28,0:04:04.96,Main,Gaiye,0000,0000,0000,,These so-called "Elite Four" serving \Nthe Demon Lord sure do play dirty.
+Dialogue: 0,0:04:05.44,0:04:09.60,Main,Gaiye,0000,0000,0000,,No matter what you may be scheming, \NI will shatter your ambitions!
+Dialogue: 0,0:04:09.80,0:04:12.82,Main,Shion,0000,0000,0000,,I cannot allow him \Nto insult Great Rimuru so!
+Dialogue: 0,0:04:12.82,0:04:15.62,Main,Diablo,0000,0000,0000,,I will go and make him be quie—
+Dialogue: 0,0:04:14.68,0:04:15.62,Main,Rimuru,0000,0000,0000,,Don't.
+Dialogue: 0,0:04:16.02,0:04:16.94,Main,Shion/Diablo,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:04:17.81,0:04:20.02,Main,Soka,0000,0000,0000,,And now it's time to get started!
+Dialogue: 0,0:04:20.23,0:04:22.92,Main,Soka,0000,0000,0000,,You can watch each party's attempt \Nat conquering the dungeon
+Dialogue: 0,0:04:22.92,0:04:27.00,Main,Soka,0000,0000,0000,,on these magically-projected giant screens.
+Dialogue: 0,0:04:30.90,0:04:34.59,Main,Soka,0000,0000,0000,,These four Dryads are \Nthe caretakers of this labyrinth.
+Dialogue: 0,0:04:34.90,0:04:37.95,Main,Soka,0000,0000,0000,,One of them will accompany each party
+Dialogue: 0,0:04:37.95,0:04:41.22,Main,Soka,0000,0000,0000,,to share information about \Nthe dungeon with them.
+Dialogue: 0,0:04:41.69,0:04:44.28,Main,Soka,0000,0000,0000,,And I will now explain the rules!
+Dialogue: 0,0:04:44.59,0:04:47.38,Main,Soka,0000,0000,0000,,First, I will give these to all of you.
+Dialogue: 0,0:04:47.79,0:04:49.38,Main,Soka,0000,0000,0000,,Please take a look at the screen.
+Dialogue: 0,0:04:49.75,0:04:53.94,Main,Soka,0000,0000,0000,,These are items we plan to sell \Nwhen the dungeon is officially opened.
+Dialogue: 0,0:04:54.30,0:04:56.70,Main,Soka,0000,0000,0000,,This one is called a Resurrection Bracelet,
+Dialogue: 0,0:04:56.70,0:05:01.52,Main,Soka,0000,0000,0000,,and I strongly encourage everyone \Nentering the dungeon to buy one.
+Dialogue: 0,0:05:01.85,0:05:05.41,Main,Soka,0000,0000,0000,,Its effect is the full \Nrestoration of your strength!
+Dialogue: 0,0:05:05.68,0:05:06.93,Main,SpectatorA,0000,0000,0000,,You're kidding!
+Dialogue: 0,0:05:06.93,0:05:07.90,Main,SpectatorB,0000,0000,0000,,That's impossible!
+Dialogue: 0,0:05:08.20,0:05:09.92,Main,Soka,0000,0000,0000,,Please calm down!
+Dialogue: 0,0:05:10.15,0:05:13.26,Main,Soka,0000,0000,0000,,This is very important, \Nso please listen closely!
+Dialogue: 0,0:05:13.26,0:05:18.52,Main,Soka,0000,0000,0000,,These items work only \Nwithin our nation's dungeon.
+Dialogue: 0,0:05:18.52,0:05:21.75,Main,Soka,0000,0000,0000,,Be sure you understand that \Nthey won't work anywhere else.
+Dialogue: 0,0:05:22.92,0:05:25.42,Main,Gaiye,0000,0000,0000,,No one can die in the dungeon?
+Dialogue: 0,0:05:25.42,0:05:27.98,Main,Gaiye,0000,0000,0000,,In that case, you'd better \Nshow us how it works!
+Dialogue: 0,0:05:28.24,0:05:29.88,Main,Mjöllmile,0000,0000,0000,,Who, me?
+Dialogue: 0,0:05:30.20,0:05:33.64,Main,Mjöllmile,0000,0000,0000,,You do have a point. All right, then.
+Dialogue: 0,0:05:33.95,0:05:37.03,Main,Benimaru,0000,0000,0000,,That's Mjöllmile for you. He's unfazed.
+Dialogue: 0,0:05:37.25,0:05:39.80,Main,Rimuru,0000,0000,0000,,Yeah, 'cause he's already tested this out.
+Dialogue: 0,0:05:39.80,0:05:41.94,Main,Rimuru,0000,0000,0000,,Though he was terrified \Nat first, of course.
+Dialogue: 0,0:05:45.47,0:05:46.83,Main,Mjöllmile,0000,0000,0000,,Okay, ready!
+Dialogue: 0,0:05:46.83,0:05:48.32,Main,Mjöllmile,0000,0000,0000,,Bye, now!
+Dialogue: 0,0:05:51.27,0:05:53.88,Main,Soka,0000,0000,0000,,Now, if you would go ahead \Nand attack Mjöllmile with—
+Dialogue: 0,0:05:53.88,0:05:55.16,Main,Gaiye,0000,0000,0000,,I will not be fooled!
+Dialogue: 0,0:06:01.72,0:06:03.51,Main,Rimuru,0000,0000,0000,,He's harassing him on purpose!
+Dialogue: 0,0:06:03.51,0:06:04.39,Main,Ramiris,0000,0000,0000,,What a jerk!
+Dialogue: 0,0:06:04.72,0:06:06.20,Main,Gaiye,0000,0000,0000,,And now I'll finish you!
+Dialogue: 0,0:06:13.07,0:06:16.15,Main,Mjöllmile,0000,0000,0000,,And as you can see, I'm just fine!
+Dialogue: 0,0:06:17.04,0:06:18.23,Main,SpectatorA,0000,0000,0000,,It's a miracle!
+Dialogue: 0,0:06:18.42,0:06:23.11,Main,Mjöllmile,0000,0000,0000,,The Resurrection Bracelet \Nalso happens to reduce pain!
+Dialogue: 0,0:06:23.47,0:06:26.47,Italics,Rimuru,0000,0000,0000,,I sure gave Mjöllmile \Na tough role to play.
+Dialogue: 0,0:06:26.47,0:06:28.40,Italics,Rimuru,0000,0000,0000,,I'll have to compensate him for it later.
+Dialogue: 0,0:06:28.68,0:06:31.27,Italics,Rimuru,0000,0000,0000,,But still, that Gaiye bastard...
+Dialogue: 0,0:06:32.06,0:06:35.36,Main,Soka,0000,0000,0000,,And they have begun their \Nexploration of the dungeon!
+Dialogue: 0,0:06:35.57,0:06:37.64,Main,Soka,0000,0000,0000,,An unknown world lies before them!
+Dialogue: 0,0:06:37.64,0:06:41.37,Main,Soka,0000,0000,0000,,What awaits our courageous challengers?!
+Dialogue: 0,0:06:43.56,0:06:47.14,Italics,Basson,0000,0000,0000,,Hmph! It's just a bunch of paths \Nthat all look the same!
+Dialogue: 0,0:06:47.14,0:06:49.16,Italics,Basson,0000,0000,0000,,And all the intersections are four-way!
+Dialogue: 0,0:06:50.04,0:06:53.02,Italics,LightningA,0000,0000,0000,,Hey, boss, didn't we already pass by here?
+Dialogue: 0,0:06:53.30,0:06:55.85,Main,Rimuru,0000,0000,0000,,Dude, at least make a map!
+Dialogue: 0,0:06:55.85,0:06:58.89,Main,Rimuru,0000,0000,0000,,Do they always just charge \Ninto these things at random?
+Dialogue: 0,0:06:59.04,0:07:00.19,Italics,Gomez,0000,0000,0000,,This isn't good.
+Dialogue: 0,0:07:00.19,0:07:02.80,Italics,Gomez,0000,0000,0000,,This dungeon is much bigger \Nthan we thought.
+Dialogue: 0,0:07:02.80,0:07:04.47,Italics,Basson,0000,0000,0000,,Are you a bunch of morons?
+Dialogue: 0,0:07:04.47,0:07:07.44,Italics,Basson,0000,0000,0000,,This is all just a bluff \Nby that Demon Lord!
+Dialogue: 0,0:07:07.44,0:07:10.52,Italics,Basson,0000,0000,0000,,He's using magic or whatever to confuse us!
+Dialogue: 0,0:07:10.84,0:07:12.08,Italics,LightningA,0000,0000,0000,,O-Oh, okay!
+Dialogue: 0,0:07:12.08,0:07:13.61,Italics,LightningB,0000,0000,0000,,That's our Basson for ya!
+Dialogue: 0,0:07:13.98,0:07:15.54,Main,Rimuru,0000,0000,0000,,These guys are hopeless.
+Dialogue: 0,0:07:15.91,0:07:19.13,Main,Basson,0000,0000,0000,,I'll work this thing out in no ti—
+Dialogue: 0,0:07:24.62,0:07:28.04,Main,Soka,0000,0000,0000,,O-Oh, dear! Is that a pitfall?
+Dialogue: 0,0:07:28.22,0:07:28.93,Main,Rimuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:07:29.17,0:07:32.40,Main,Rimuru,0000,0000,0000,,Did we have pitfalls \Non the very first floor?
+Dialogue: 0,0:07:33.69,0:07:34.63,Main,Rimuru,0000,0000,0000,,Ramiris-kun?
+Dialogue: 0,0:07:35.62,0:07:36.98,Main,Ramiris,0000,0000,0000,,H-How may I help you?
+Dialogue: 0,0:07:37.27,0:07:40.31,Main,Rimuru,0000,0000,0000,,Well, I mean, that's one of \Nthe floors I designed.
+Dialogue: 0,0:07:41.08,0:07:43.25,Main,Rimuru,0000,0000,0000,,You didn't mess with it, did you?
+Dialogue: 0,0:07:44.91,0:07:47.15,Main,Ramiris,0000,0000,0000,,W-Well, the truth is...
+Dialogue: 0,0:07:47.15,0:07:50.69,Main,Ramiris,0000,0000,0000,,We simply wanted to make \Nthe labyrinth feel more complete.
+Dialogue: 0,0:07:50.93,0:07:52.89,Main,Rimuru,0000,0000,0000,,How many pitfalls did you put in it?
+Dialogue: 0,0:07:52.89,0:07:55.46,Main,Ramiris,0000,0000,0000,,Q-Quite a few, actually.
+Dialogue: 0,0:07:55.46,0:07:59.40,Main,Rimuru,0000,0000,0000,,Look, a floor that big \Ndoesn't even need pitfalls!
+Dialogue: 0,0:07:59.78,0:08:02.79,Main,Rimuru,0000,0000,0000,,We {\i1}want{\i0} them to get lost \Nso they burn more energy.
+Dialogue: 0,0:08:02.79,0:08:04.93,Main,Rimuru,0000,0000,0000,,Why would you give them a shortcut?
+Dialogue: 0,0:08:04.93,0:08:09.19,Main,Ramiris,0000,0000,0000,,B-But there were even nastier \Npitfalls on the lower floors!
+Dialogue: 0,0:08:09.19,0:08:12.72,Main,Ramiris,0000,0000,0000,,So I thought maybe you'd \Nforgotten to place them!
+Dialogue: 0,0:08:12.72,0:08:15.00,Main,Ramiris,0000,0000,0000,,I had good intentions! I swear!
+Dialogue: 0,0:08:15.00,0:08:16.76,Main,Rimuru,0000,0000,0000,,Well, no one asked!
+Dialogue: 0,0:08:17.63,0:08:20.00,Main,Soka,0000,0000,0000,,Team Kaval is coming along well.
+Dialogue: 0,0:08:20.00,0:08:21.97,Main,Soka,0000,0000,0000,,They're even writing down what they learn.
+Dialogue: 0,0:08:21.97,0:08:23.49,Main,Soka,0000,0000,0000,,A model conquest!
+Dialogue: 0,0:08:23.49,0:08:25.03,Italics,Gido,0000,0000,0000,,I think it's this way.
+Dialogue: 0,0:08:26.72,0:08:30.02,Main,Soka,0000,0000,0000,,They've already found \Ntheir third treasure chest!
+Dialogue: 0,0:08:30.24,0:08:33.09,Main,Rimuru,0000,0000,0000,,Oh, Eren's team is doing really well.
+Dialogue: 0,0:08:33.44,0:08:35.48,Main,Rimuru,0000,0000,0000,,They haven't fallen into any pitfalls,
+Dialogue: 0,0:08:35.48,0:08:37.85,Main,Rimuru,0000,0000,0000,,and they're avoiding all \Nthe traps I set, too.
+Dialogue: 0,0:08:38.76,0:08:40.72,Main,Rimuru,0000,0000,0000,,Huh? Hey, Ramiris...
+Dialogue: 0,0:08:40.72,0:08:42.49,Main,Ramiris,0000,0000,0000,,H-How may I help you?
+Dialogue: 0,0:08:43.02,0:08:45.13,Main,Rimuru,0000,0000,0000,,I trust you.
+Dialogue: 0,0:08:45.13,0:08:47.72,Main,Rimuru,0000,0000,0000,,You wouldn't hide anything from me, right?
+Dialogue: 0,0:08:47.72,0:08:49.84,Main,Ramiris,0000,0000,0000,,Of course not, Rimuru!
+Dialogue: 0,0:08:50.12,0:08:53.86,Main,Rimuru,0000,0000,0000,,Then I'll ask this: did you \Ndo something to Eren's party?
+Dialogue: 0,0:08:54.11,0:08:56.50,Main,Ramiris,0000,0000,0000,,W-Well, the truth is...
+Dialogue: 0,0:08:56.50,0:08:58.64,Main,Rimuru,0000,0000,0000,,Not again! What did you do?
+Dialogue: 0,0:08:58.64,0:09:04.15,Main,Ramiris,0000,0000,0000,,Oh, well... I had Eren bring us snacks...
+Dialogue: 0,0:09:04.34,0:09:06.89,Flashback,Eren,0000,0000,0000,,Hi, everyone!
+Dialogue: 0,0:09:06.89,0:09:08.81,Flashback,Eren,0000,0000,0000,,I brought you a snack!
+Dialogue: 0,0:09:08.81,0:09:11.12,Flashback,Eren,0000,0000,0000,,It's a cake made by Mr. Yoshida!
+Dialogue: 0,0:09:11.12,0:09:11.90,Flashback,Ramiris,0000,0000,0000,,Wow!
+Dialogue: 0,0:09:11.90,0:09:15.16,Flashback,Eren,0000,0000,0000,,So where are the pitfalls located?
+Dialogue: 0,0:09:15.16,0:09:17.55,Flashback,Eren,0000,0000,0000,,I want to know where \Nthe treasure chests are, too!
+Dialogue: 0,0:09:19.19,0:09:19.99,Flashback,Ramiris,0000,0000,0000,,Okay, so...
+Dialogue: 0,0:09:20.33,0:09:22.32,Main,Ramiris,0000,0000,0000,,W-Well, can you blame me?!
+Dialogue: 0,0:09:22.32,0:09:24.62,Main,Ramiris,0000,0000,0000,,I couldn't fight the magic of cake!
+Dialogue: 0,0:09:24.62,0:09:27.29,Main,Ramiris,0000,0000,0000,,And you and Master said it was okay!
+Dialogue: 0,0:09:27.29,0:09:29.00,Italics,Rimuru,0000,0000,0000,,You're yelling at {\i0}me{\i1}?
+Dialogue: 0,0:09:29.36,0:09:31.39,Italics,Rimuru,0000,0000,0000,,This is obvious bribery.
+Dialogue: 0,0:09:31.39,0:09:34.00,Italics,Rimuru,0000,0000,0000,,So this is how quickly \Ncorruption spreads...
+Dialogue: 0,0:09:34.72,0:09:37.96,Main,Rimuru,0000,0000,0000,,Oh, well. It's only for the first floor.
+Dialogue: 0,0:09:37.96,0:09:41.64,Main,Rimuru,0000,0000,0000,,None of the really useful treasures \Nare on this floor, anyway.
+Dialogue: 0,0:09:41.64,0:09:46.11,Main,Soka,0000,0000,0000,,Team Kaval seems to be doing \Na good job finding treasure chests.
+Dialogue: 0,0:09:46.11,0:09:50.43,Main,Mjöllmile,0000,0000,0000,,It looks like there are small rooms \Nthat house treasure chests.
+Dialogue: 0,0:09:50.43,0:09:54.12,Main,Mjöllmile,0000,0000,0000,,But I'm told some of them are traps, \Nso they'd best be careful.
+Dialogue: 0,0:09:54.43,0:09:57.48,Main,Mjöllmile,0000,0000,0000,,There are three types of treasure chests: \Ngold, silver, and bronze.
+Dialogue: 0,0:09:57.48,0:10:00.40,Main,Mjöllmile,0000,0000,0000,,Only the bronze ones seem \Nto have traps among them.
+Dialogue: 0,0:10:00.40,0:10:03.36,Main,Soka,0000,0000,0000,,So it's the gold treasure \Nchests they're really after?
+Dialogue: 0,0:10:03.36,0:10:06.12,Main,Mjöllmile,0000,0000,0000,,Yes, and the gold treasure chests appear
+Dialogue: 0,0:10:06.12,0:10:10.04,Main,Mjöllmile,0000,0000,0000,,only in the boss rooms \Nfound on every tenth floor.
+Dialogue: 0,0:10:10.04,0:10:11.96,Main,Soka,0000,0000,0000,,What is the reason behind that?
+Dialogue: 0,0:10:11.96,0:10:16.86,Main,Mjöllmile,0000,0000,0000,,Ah, well, Bovix has been named \Nthe guardian of the fiftieth floor.
+Dialogue: 0,0:10:16.86,0:10:19.42,Main,Mjöllmile,0000,0000,0000,,Boss monsters like him \Nare found on every tenth floor,
+Dialogue: 0,0:10:19.42,0:10:22.54,Main,Mjöllmile,0000,0000,0000,,guarding a room that precedes \Nthe stairway down.
+Dialogue: 0,0:10:22.54,0:10:26.00,Main,Mjöllmile,0000,0000,0000,,Only those who can defeat these powerful \Nfoes are worthy of gold treasures.
+Dialogue: 0,0:10:26.00,0:10:27.64,Main,Mjöllmile,0000,0000,0000,,And inside them is...
+Dialogue: 0,0:10:28.15,0:10:33.64,Main,Mjöllmile,0000,0000,0000,,Rare equipment! Rare equipment \Ncan be found inside them!
+Dialogue: 0,0:10:33.99,0:10:36.57,Italics,Rimuru,0000,0000,0000,,This feels like a late-night \NTV shopping program.
+Dialogue: 0,0:10:36.57,0:10:39.28,Italics,Rimuru,0000,0000,0000,,I feel embarrassed for \Nhelping them come up with it.
+Dialogue: 0,0:10:39.28,0:10:41.16,Italics,Rimuru,0000,0000,0000,,Makes for an effective plug, though.
+Dialogue: 0,0:10:41.40,0:10:44.91,Main,Soka,0000,0000,0000,,Everyone here has already witnessed \Nhow strong Bovix is!
+Dialogue: 0,0:10:45.11,0:10:48.41,Main,Soka,0000,0000,0000,,Any who take pride in their strength \Nare welcome to take him on!
+Dialogue: 0,0:10:48.41,0:10:52.09,Main,Mjöllmile,0000,0000,0000,,Yes, and one more thing! \NAs you have just seen,
+Dialogue: 0,0:10:52.09,0:10:54.59,Main,Mjöllmile,0000,0000,0000,,each floor is quite spacious,
+Dialogue: 0,0:10:54.59,0:10:59.42,Main,Mjöllmile,0000,0000,0000,,so you can expect to spend \Nseveral days conquering it!
+Dialogue: 0,0:10:59.84,0:11:02.53,Main,Rimuru,0000,0000,0000,,Only bronze treasure chests \Nare on the first floor.
+Dialogue: 0,0:11:02.53,0:11:05.07,Main,Rimuru,0000,0000,0000,,Uh, you didn't mess with \Nwhat's in them, did you?
+Dialogue: 0,0:11:05.07,0:11:06.74,Main,Ramiris,0000,0000,0000,,No, sir, I did not!
+Dialogue: 0,0:11:06.96,0:11:08.03,Main,Rimuru,0000,0000,0000,,Okay, good.
+Dialogue: 0,0:11:08.34,0:11:12.84,Main,Rimuru,0000,0000,0000,,Eren's party and their model conquest \Nis good promotion in itself.
+Dialogue: 0,0:11:13.18,0:11:14.83,Main,Rimuru,0000,0000,0000,,How's Masayuki doing, anyway?
+Dialogue: 0,0:11:14.83,0:11:17.06,Main,Soka,0000,0000,0000,,Oh, my! This is remarkable!
+Dialogue: 0,0:11:17.06,0:11:21.19,Main,Soka,0000,0000,0000,,Team Lightspeed has already \Nreached the third floor!
+Dialogue: 0,0:11:21.19,0:11:23.61,Main,Soka,0000,0000,0000,,It's clear why they're \Nknown as "Lightspeed"!
+Dialogue: 0,0:11:23.61,0:11:26.20,Main,Soka,0000,0000,0000,,They're conquering the dungeon \Nat an incredible pace!
+Dialogue: 0,0:11:26.20,0:11:27.86,Main,Rimuru,0000,0000,0000,,Wait, how?!
+Dialogue: 0,0:11:27.86,0:11:31.00,Main,Rimuru,0000,0000,0000,,It hasn't even been 30 minutes \Nand they're three floors deep already?!
+Dialogue: 0,0:11:35.14,0:11:36.17,Main,Soka,0000,0000,0000,,Oh, my!
+Dialogue: 0,0:11:36.17,0:11:40.51,Main,Soka,0000,0000,0000,,Now they've used a pitfall \Nto reach the fourth floor!
+Dialogue: 0,0:11:40.51,0:11:43.96,Main,Crowd,0000,0000,0000,,Masayuki! Masayuki!
+Dialogue: 0,0:11:43.96,0:11:46.56,Main,Shion,0000,0000,0000,,They laughed their heads off \Nwhen Basson's party fell.
+Dialogue: 0,0:11:46.56,0:11:48.52,Main,Benimaru,0000,0000,0000,,It doesn't get more unfair than that.
+Dialogue: 0,0:11:48.92,0:11:53.02,Italics,Masayuki,0000,0000,0000,,You didn't tell me there'd be \Nthis many pitfalls, Rimuru-san!
+Dialogue: 0,0:11:53.42,0:11:56.93,Italics,Jinrai,0000,0000,0000,,Looks like monsters start showing up \Nin the corridors from here on.
+Dialogue: 0,0:12:00.28,0:12:02.15,Italics,Jinrai,0000,0000,0000,,Well, let's do this!
+Dialogue: 0,0:12:02.62,0:12:06.15,Main,Soka,0000,0000,0000,,How about Gaiye, the only challenger \Ntaking on the dungeon alone?
+Dialogue: 0,0:12:06.15,0:12:06.99,Main,Soka,0000,0000,0000,,Look at that!
+Dialogue: 0,0:12:06.99,0:12:10.30,Main,Soka,0000,0000,0000,,He's racing through at a blazing speed!
+Dialogue: 0,0:12:10.30,0:12:14.58,Main,Soka,0000,0000,0000,,He's already on the second floor \Nand approaching the stairs to the third!
+Dialogue: 0,0:12:15.00,0:12:17.01,Main,Rimuru,0000,0000,0000,,He's heading straight for the stairways.
+Dialogue: 0,0:12:17.38,0:12:20.59,Main,Rimuru,0000,0000,0000,,Is he using magic \Nor something to locate them?
+Dialogue: 0,0:12:20.59,0:12:24.59,Italics_Top,Raphael,0000,0000,0000,,Answer. This is the effect of his \Nelemental spell Auto Mapping.
+Dialogue: 0,0:12:24.59,0:12:25.65,Main,Rimuru,0000,0000,0000,,I see.
+Dialogue: 0,0:12:25.65,0:12:28.88,Main,Rimuru,0000,0000,0000,,A spell that displays location \Ninformation in his mind,
+Dialogue: 0,0:12:28.88,0:12:30.48,Main,Rimuru,0000,0000,0000,,like Great Sage used to do for me.
+Dialogue: 0,0:12:30.85,0:12:33.40,Main,Benimaru,0000,0000,0000,,So he can use magic in addition to swords.
+Dialogue: 0,0:12:33.70,0:12:35.98,Main,Rimuru,0000,0000,0000,,Well, there aren't many A-rankers like him.
+Dialogue: 0,0:12:36.19,0:12:40.55,Main,Diablo,0000,0000,0000,,At this pace, he should reach \Nthe fifth floor before time is up.
+Dialogue: 0,0:12:40.76,0:12:42.98,Main,Rimuru,0000,0000,0000,,Yeah. But still...
+Dialogue: 0,0:12:47.25,0:12:49.74,Main,Soka,0000,0000,0000,,Gaiye is finding treasures \None after another!
+Dialogue: 0,0:12:50.10,0:12:53.96,Main,Soka,0000,0000,0000,,And they're all silver chests, \Nas if he's targeting them alone!
+Dialogue: 0,0:12:53.96,0:12:56.04,Main,Rimuru,0000,0000,0000,,How is he doing that?
+Dialogue: 0,0:12:57.28,0:12:59.29,Italics,Rimuru,0000,0000,0000,,Sensei doesn't know either, huh?
+Dialogue: 0,0:13:00.28,0:13:04.65,Main,Ramiris,0000,0000,0000,,That Gaiye fella seems \Nreally steeped in greed.
+Dialogue: 0,0:13:04.65,0:13:07.89,Main,Rimuru,0000,0000,0000,,He's someone I hope \NI never have to deal with.
+Dialogue: 0,0:13:10.45,0:13:12.84,Main,Veldora,0000,0000,0000,,So you've come, insects!
+Dialogue: 0,0:13:12.84,0:13:16.26,Main,Veldora,0000,0000,0000,,None can escape the Storm Dragon!
+Dialogue: 0,0:13:19.79,0:13:24.39,Main,Veldora,0000,0000,0000,,Hmm... Maybe a more dignified \Natmosphere would be better...
+Dialogue: 0,0:13:26.04,0:13:27.95,Main,Veldora,0000,0000,0000,,So you've come, ins—
+Dialogue: 0,0:13:34.03,0:13:36.83,Italics,Gamma,0000,0000,0000,,All party members have been \Nrendered unable to proceed.
+Dialogue: 0,0:13:37.36,0:13:39.34,Italics,Gamma,0000,0000,0000,,You will be teleported to the entrance.
+Dialogue: 0,0:13:41.76,0:13:43.00,Main,Soka,0000,0000,0000,,Oh, dear!
+Dialogue: 0,0:13:43.00,0:13:47.44,Main,Soka,0000,0000,0000,,Team Great Lightning \Nhas been sent back to the start!
+Dialogue: 0,0:13:47.44,0:13:48.96,Main,Soka,0000,0000,0000,,Will you be going in again?
+Dialogue: 0,0:13:48.96,0:13:50.55,Main,Basson,0000,0000,0000,,Y-You'd better believe it!
+Dialogue: 0,0:13:52.55,0:13:54.40,Main,Rimuru,0000,0000,0000,,How many times does this make?
+Dialogue: 0,0:13:54.40,0:13:57.89,Main,Shion,0000,0000,0000,,Last time, they all fell \Nfor a sleeping gas trap.
+Dialogue: 0,0:13:57.89,0:13:59.20,Main,Rimuru,0000,0000,0000,,They suck at this.
+Dialogue: 0,0:13:59.60,0:14:02.95,Main,Rimuru,0000,0000,0000,,Anyway, is Eren's party \Nstill on the first floor?
+Dialogue: 0,0:14:02.95,0:14:05.44,Main,Rimuru,0000,0000,0000,,They're being a little {\i1}too{\i0} careful now.
+Dialogue: 0,0:14:05.44,0:14:08.56,Italics,Eren,0000,0000,0000,,We've got enough potions now. \NWe're set, right?
+Dialogue: 0,0:14:08.56,0:14:09.95,Italics,Gido,0000,0000,0000,,Are we really going?
+Dialogue: 0,0:14:09.95,0:14:10.64,Italics,Kaval,0000,0000,0000,,Do I have a say?
+Dialogue: 0,0:14:10.64,0:14:11.70,Italics,Eren,0000,0000,0000,,Let's go!
+Dialogue: 0,0:14:12.02,0:14:15.33,Italics,Eren,0000,0000,0000,,We're after the big one!
+Dialogue: 0,0:14:15.33,0:14:18.58,Main,Soka,0000,0000,0000,,Oh! It looks like Team Kaval \Nis making a move!
+Dialogue: 0,0:14:24.22,0:14:26.70,Main,Soka,0000,0000,0000,,In a drastic turn from their \Ncareful progress thus far,
+Dialogue: 0,0:14:26.70,0:14:28.84,Main,Soka,0000,0000,0000,,they're shooting right \Nfor the lower floors now!
+Dialogue: 0,0:14:29.13,0:14:31.26,Main,Erald,0000,0000,0000,,My little Eren!
+Dialogue: 0,0:14:31.26,0:14:35.62,Main,Mjöllmile,0000,0000,0000,,Hmm... Is this part of a strategy \Nto find better treasures?
+Dialogue: 0,0:14:35.62,0:14:38.52,Main,Soka,0000,0000,0000,,Do silver chests occasionally \Nhold rare items, as well?
+Dialogue: 0,0:14:38.52,0:14:41.33,Main,Mjöllmile,0000,0000,0000,,Yes, but you can't find them \Njust by looking for them.
+Dialogue: 0,0:14:41.33,0:14:45.24,Main,Mjöllmile,0000,0000,0000,,Gaiye, for example, has found \Nroughly twenty silver chests,
+Dialogue: 0,0:14:45.24,0:14:46.90,Main,Mjöllmile,0000,0000,0000,,but none have been rare.
+Dialogue: 0,0:14:46.90,0:14:50.60,Main,Soka,0000,0000,0000,,So if one wants only rare treasures, \Nthey must focus on gold chests?
+Dialogue: 0,0:14:50.60,0:14:57.30,Main,Mjöllmile,0000,0000,0000,,Indeed, but gold chests \Nare only found in either boss rooms or...
+Dialogue: 0,0:14:57.30,0:14:59.04,Main,Soka,0000,0000,0000,,They're found somewhere else, too?
+Dialogue: 0,0:14:59.21,0:15:03.36,Main,Mjöllmile,0000,0000,0000,,There are also some bosses, known as\Narea bosses, that appear randomly.
+Dialogue: 0,0:15:03.36,0:15:08.21,Main,Mjöllmile,0000,0000,0000,,The rooms they're guarding can \Nhave gold chests sometimes.
+Dialogue: 0,0:15:08.40,0:15:09.41,Main,Rimuru,0000,0000,0000,,Hey, Ramiris.
+Dialogue: 0,0:15:09.41,0:15:09.93,Main,Ramiris,0000,0000,0000,,Sir!
+Dialogue: 0,0:15:10.40,0:15:14.84,Main,Rimuru,0000,0000,0000,,Did the info you gave them include \Nthe locations of area bosses?
+Dialogue: 0,0:15:14.84,0:15:16.11,Main,Ramiris,0000,0000,0000,,Well, um...
+Dialogue: 0,0:15:16.11,0:15:17.18,Main,Rimuru,0000,0000,0000,,Did it?
+Dialogue: 0,0:15:17.86,0:15:20.14,Main,Ramiris,0000,0000,0000,,I do believe it did!
+Dialogue: 0,0:15:20.60,0:15:22.14,Main,Rimuru,0000,0000,0000,,What the hell, man?
+Dialogue: 0,0:15:22.72,0:15:24.60,Italics,Rimuru,0000,0000,0000,,I gotta stay positive about this.
+Dialogue: 0,0:15:24.60,0:15:26.88,Italics,Rimuru,0000,0000,0000,,There are some pretty \Nnasty monsters in there,
+Dialogue: 0,0:15:26.88,0:15:30.13,Italics,Rimuru,0000,0000,0000,,but if they know about them, \Nthey can prepare for them.
+Dialogue: 0,0:15:32.20,0:15:34.82,Italics,Gido,0000,0000,0000,,Oh, imagine that! It's a giant bat!
+Dialogue: 0,0:15:34.82,0:15:37.47,Italics,Eren,0000,0000,0000,,Don't panic! Kaval, I'm counting on you!
+Dialogue: 0,0:15:37.47,0:15:39.83,Italics,Kaval,0000,0000,0000,,I don't want it sucking my blood, though...
+Dialogue: 0,0:15:39.83,0:15:42.84,Italics,Rimuru,0000,0000,0000,,That looks a bit forced, but... okay...
+Dialogue: 0,0:15:44.58,0:15:46.25,Italics,Eren,0000,0000,0000,,Here goes!
+Dialogue: 0,0:15:49.10,0:15:51.59,Italics,Eren,0000,0000,0000,,Icicle Shot!
+Dialogue: 0,0:15:56.83,0:15:58.88,Italics,Kaval,0000,0000,0000,,Th-That was a close one.
+Dialogue: 0,0:15:59.10,0:16:01.38,Main,Erald,0000,0000,0000,,My sweet Eren! You're the best—
+Dialogue: 0,0:16:01.38,0:16:02.65,Main,Elmesia,0000,0000,0000,,Pipe down.
+Dialogue: 0,0:16:01.38,0:16:02.65,Main,Erald,0000,0000,0000,,Ow!
+Dialogue: 0,0:16:02.65,0:16:05.93,Main,Rimuru,0000,0000,0000,,Hmm... When I see it this way, \Nmaybe we made it too easy...
+Dialogue: 0,0:16:05.93,0:16:06.94,Main,Ramiris,0000,0000,0000,,Yeah, maybe.
+Dialogue: 0,0:16:06.94,0:16:11.79,Main,Ramiris,0000,0000,0000,,For Basson's party, it might have been \Na life-or-death battle,
+Dialogue: 0,0:16:11.79,0:16:15.35,Main,Ramiris,0000,0000,0000,,but if you consider Eren's party \Nthe benchmark...
+Dialogue: 0,0:16:15.35,0:16:16.87,Main,Rimuru,0000,0000,0000,,You shouldn't be saying all this!
+Dialogue: 0,0:16:19.85,0:16:21.23,Italics,Gido,0000,0000,0000,,It's a sword.
+Dialogue: 0,0:16:21.23,0:16:22.20,Italics,Kaval,0000,0000,0000,,A sword?!
+Dialogue: 0,0:16:22.20,0:16:24.83,Italics,Eren,0000,0000,0000,,I wanted something a mage could use!
+Dialogue: 0,0:16:24.83,0:16:25.75,Italics,Kaval,0000,0000,0000,,All right!
+Dialogue: 0,0:16:25.75,0:16:28.80,Italics_Top,Kaval,0000,0000,0000,,The heavens were keeping \Nan eye on my efforts!
+Dialogue: 0,0:16:29.04,0:16:30.60,Main,Rimuru,0000,0000,0000,,The Tempest Sword?!
+Dialogue: 0,0:16:30.60,0:16:33.17,Main,Rimuru,0000,0000,0000,,That's beyond rare! That's a unique item!
+Dialogue: 0,0:16:33.57,0:16:35.06,Main,Rimuru,0000,0000,0000,,I feel like I'm losing.
+Dialogue: 0,0:16:35.06,0:16:38.43,Main,Soka,0000,0000,0000,,Oh, wow! They really did find \Na weapon, Mjöllmile!
+Dialogue: 0,0:16:38.43,0:16:40.20,Main,Mjöllmile,0000,0000,0000,,Well, of course they did!
+Dialogue: 0,0:16:40.20,0:16:41.85,Main,Mjöllmile,0000,0000,0000,,None of the gold chests are duds!
+Dialogue: 0,0:16:41.85,0:16:45.06,Main,Mjöllmile,0000,0000,0000,,Those are the words of Great Rimuru himself!
+Dialogue: 0,0:16:50.74,0:16:51.79,Main,Eren,0000,0000,0000,,We're back!
+Dialogue: 0,0:16:51.79,0:16:52.71,Main,Soka,0000,0000,0000,,Wow!
+Dialogue: 0,0:16:52.71,0:16:56.95,Main,Soka,0000,0000,0000,,Team Kaval has made their way back \Nbefore the time limit!
+Dialogue: 0,0:16:57.20,0:16:58.68,Main,Soka,0000,0000,0000,,Good work in there!
+Dialogue: 0,0:16:58.90,0:17:02.20,Main,Eren,0000,0000,0000,,We managed to get some \Ntreasure, too! It was fun!
+Dialogue: 0,0:17:02.65,0:17:03.68,Main,Rimuru,0000,0000,0000,,Sheesh...
+Dialogue: 0,0:17:03.68,0:17:05.96,Main,Rimuru,0000,0000,0000,,I don't know if I should \Ncall them calculating or...
+Dialogue: 0,0:17:05.96,0:17:08.96,Main,Erald,0000,0000,0000,,I'm so glad my little Eren is safe...
+Dialogue: 0,0:17:09.37,0:17:11.71,Main,AdventurerA,0000,0000,0000,,I bet we could make it at least that far.
+Dialogue: 0,0:17:11.71,0:17:13.71,Main,AdventurerB,0000,0000,0000,,Yeah, and if we die, we'll just come back.
+Dialogue: 0,0:17:13.92,0:17:16.56,Main,AdventurerA,0000,0000,0000,,And we can get magicrystals \Nfor defeating monsters!
+Dialogue: 0,0:17:16.56,0:17:18.96,Main,AdventurerA,0000,0000,0000,,That alone makes it worthwhile!
+Dialogue: 0,0:17:19.15,0:17:21.34,Main,AdventurerB,0000,0000,0000,,Okay! Let's try it out sometime!
+Dialogue: 0,0:17:21.34,0:17:22.27,Main,AdventurerAC,0000,0000,0000,,Yeah!
+Dialogue: 0,0:17:22.27,0:17:24.76,Italics,Rimuru,0000,0000,0000,,Well, they did their job \Npromoting it, I guess.
+Dialogue: 0,0:17:24.76,0:17:26.03,Main,Soka,0000,0000,0000,,Oh, dear!
+Dialogue: 0,0:17:26.03,0:17:28.16,Main,Soka,0000,0000,0000,,Now we're looking at Team Lightspeed,
+Dialogue: 0,0:17:28.16,0:17:31.27,Main,Soka,0000,0000,0000,,and they've already reached \Nthe tenth floor!
+Dialogue: 0,0:17:31.54,0:17:34.03,Italics,Jiwu,0000,0000,0000,,There should be a boss \Nmonster on this floor.
+Dialogue: 0,0:17:34.03,0:17:36.28,Italics,Jinrai,0000,0000,0000,,It definitely has that feel.
+Dialogue: 0,0:17:36.28,0:17:38.66,Italics,Bernie,0000,0000,0000,,Let's show them what we can do.
+Dialogue: 0,0:17:38.66,0:17:40.19,Italics,Masayuki,0000,0000,0000,,Y-Yeah.
+Dialogue: 0,0:17:49.54,0:17:52.71,Italics,Jinrai,0000,0000,0000,,Leave this one to me, Masayuki!
+Dialogue: 0,0:18:02.44,0:18:04.79,Italics,Jinrai,0000,0000,0000,,I did it, Masayuki!
+Dialogue: 0,0:18:04.79,0:18:07.68,Main,Soka,0000,0000,0000,,A-Amazing! He took out \Nthe boss in the blink of an eye!
+Dialogue: 0,0:18:21.53,0:18:24.52,Main,Soka,0000,0000,0000,,They've obtained a rare item \Nand returned safely!
+Dialogue: 0,0:18:24.52,0:18:27.80,Main,Soka,0000,0000,0000,,That was just too fast! \NTheir "Lightspeed" nickname tells no lies!
+Dialogue: 0,0:18:28.52,0:18:31.41,Main,Rimuru,0000,0000,0000,,We're taking all the pitfalls \Nout of the early floors.
+Dialogue: 0,0:18:31.41,0:18:35.80,Main,Mjöllmile,0000,0000,0000,,Ah, it looks like Gaiye is \Nabout to take on the same boss!
+Dialogue: 0,0:18:39.58,0:18:43.26,Italics,Gaiye,0000,0000,0000,,Damn it! That useless Hero beat me here!
+Dialogue: 0,0:18:43.26,0:18:46.82,Main,Soka,0000,0000,0000,,Mjöllmile, what happens in this situation?
+Dialogue: 0,0:18:46.82,0:18:51.12,Main,Mjöllmile,0000,0000,0000,,Well, bosses respawn \Nafter about 30 minutes.
+Dialogue: 0,0:18:51.12,0:18:53.00,Main,Soka,0000,0000,0000,,Along with the gold treasure chest?
+Dialogue: 0,0:18:53.00,0:18:54.90,Main,Mjöllmile,0000,0000,0000,,Yes, so I've heard.
+Dialogue: 0,0:18:54.90,0:18:58.17,Main,Mjöllmile,0000,0000,0000,,Great Rimuru seemed concerned that
+Dialogue: 0,0:18:58.17,0:19:00.89,Main,Mjöllmile,0000,0000,0000,,challengers would fight \Nover bosses otherwise.
+Dialogue: 0,0:19:00.89,0:19:02.54,Main,Soka,0000,0000,0000,,I see, I see!
+Dialogue: 0,0:19:02.92,0:19:04.91,Italics,Gaiye,0000,0000,0000,,Hmph! Okay, fine!
+Dialogue: 0,0:19:05.23,0:19:08.37,Italics,Gaiye,0000,0000,0000,,Hey! Bring that boss thing back right now!
+Dialogue: 0,0:19:09.87,0:19:12.37,Main,Delta,0000,0000,0000,,Fifteen minutes remain in the challenge.
+Dialogue: 0,0:19:12.37,0:19:13.40,Main,Delta,0000,0000,0000,,Will you continue?
+Dialogue: 0,0:19:13.40,0:19:14.72,Main,Gaiye,0000,0000,0000,,Stop toying with me!
+Dialogue: 0,0:19:14.72,0:19:17.01,Main,Gaiye,0000,0000,0000,,Bring the boss back right this instant!
+Dialogue: 0,0:19:17.29,0:19:20.00,Main,Delta,0000,0000,0000,,The boss will respawn in 28 minutes.
+Dialogue: 0,0:19:20.35,0:19:22.01,Main,Delta,0000,0000,0000,,You won't see it in time.
+Dialogue: 0,0:19:22.01,0:19:22.81,Main,Gaiye,0000,0000,0000,,Hah!
+Dialogue: 0,0:19:22.81,0:19:28.43,Main,Gaiye,0000,0000,0000,,There's nothing forcing me \Nto follow you people's rules!
+Dialogue: 0,0:19:30.60,0:19:32.69,Main,Delta,0000,0000,0000,,Clear rule violation confirmed.
+Dialogue: 0,0:19:33.04,0:19:35.10,Main,Delta,0000,0000,0000,,I will hereby punish the offender.
+Dialogue: 0,0:19:35.10,0:19:36.73,Main,Gaiye,0000,0000,0000,,Hah! Punish me, you say?
+Dialogue: 0,0:19:37.08,0:19:39.36,Main,Gaiye,0000,0000,0000,,As if you stand a chance against—
+Dialogue: 0,0:19:41.22,0:19:42.59,Main,Gaiye,0000,0000,0000,,No vines can hold me!
+Dialogue: 0,0:19:43.67,0:19:46.87,Main,Delta,0000,0000,0000,,Removing the Resurrection \NBracelet's pain reduction effect.
+Dialogue: 0,0:19:49.52,0:19:53.37,Main,Gaiye,0000,0000,0000,,D-Damn you! You think you've beaten me?!
+Dialogue: 0,0:19:53.64,0:19:56.75,Main,Delta,0000,0000,0000,,This is your final warning. \NWill you apologize?
+Dialogue: 0,0:19:56.75,0:19:59.96,Main,Gaiye,0000,0000,0000,,Don't mock me! Magic like this can't—
+Dialogue: 0,0:20:05.57,0:20:08.90,Main,AdventurerA,0000,0000,0000,,No way... Gaiye's rank A, \Nand he went down instantly?
+Dialogue: 0,0:20:09.26,0:20:12.05,Main - Top,Ramiris,0000,0000,0000,,Yeah, baby! Serves ya right!
+Dialogue: 0,0:20:09.56,0:20:13.38,Italics,Rimuru,0000,0000,0000,,Dryads are already higher than \Nrank A the moment they're born.
+Dialogue: 0,0:20:13.38,0:20:15.72,Italics,Rimuru,0000,0000,0000,,And Treyni-san and her \Nsisters trained them,
+Dialogue: 0,0:20:15.72,0:20:17.16,Italics,Rimuru,0000,0000,0000,,so this was bound to happen.
+Dialogue: 0,0:20:17.16,0:20:19.78,Main,Soka,0000,0000,0000,,Ah, and now Gaiye has come back!
+Dialogue: 0,0:20:20.13,0:20:21.78,Main,Soka,0000,0000,0000,,But, um, it looks like...
+Dialogue: 0,0:20:22.00,0:20:25.11,Main,Soka,0000,0000,0000,,Unlike you, Mjöllmile, he's unconscious.
+Dialogue: 0,0:20:25.11,0:20:29.78,Main,Mjöllmile,0000,0000,0000,,Yeah, 'cause the pain reduction \Non his Resurrection Bracelet was removed.
+Dialogue: 0,0:20:29.78,0:20:33.28,Main,Mjöllmile,0000,0000,0000,,If you ignore the rules, \Nwe will bring the hammer down on you.
+Dialogue: 0,0:20:33.28,0:20:37.08,Main,Mjöllmile,0000,0000,0000,,Any items you acquired inside \Nwill be confiscated, as well.
+Dialogue: 0,0:20:37.08,0:20:39.59,Main,Soka,0000,0000,0000,,On the other hand, \Nas long as you obey the rules,
+Dialogue: 0,0:20:39.59,0:20:42.88,Main,Soka,0000,0000,0000,,the Resurrection Bracelet's \Nprotections are flawless!
+Dialogue: 0,0:20:42.88,0:20:45.54,Main,Soka,0000,0000,0000,,We hope that, rather than \Nfight amongst each other,
+Dialogue: 0,0:20:45.54,0:20:50.48,Main,Soka,0000,0000,0000,,adventurers will follow the proper \Nprocedure in conquering our dungeon!
+Dialogue: 0,0:20:50.48,0:20:51.60,Main,Mjöllmile,0000,0000,0000,,Uh-huh.
+Dialogue: 0,0:20:53.16,0:20:55.77,Main,Soka,0000,0000,0000,,Um, actually... \Nwhat about Team Great Lightning?
+Dialogue: 0,0:21:01.49,0:21:03.60,Main,Soka,0000,0000,0000,,And that's time!
+Dialogue: 0,0:21:09.63,0:21:12.95,Main,Rimuru,0000,0000,0000,,What did you think? \NDid you enjoy our dungeon?
+Dialogue: 0,0:21:13.44,0:21:17.73,Main,Rimuru,0000,0000,0000,,We plan to officially open it \Nto the public in the near future.
+Dialogue: 0,0:21:18.29,0:21:20.16,Main,Rimuru,0000,0000,0000,,And I'll guarantee your safety,
+Dialogue: 0,0:21:20.40,0:21:23.32,Main,Rimuru,0000,0000,0000,,so if this has piqued your interest, \Nplease give it a shot.
+Dialogue: 0,0:21:24.19,0:21:28.17,Main,Rimuru,0000,0000,0000,,And those who succeed \Nin conquering all 100 floors...
+Dialogue: 0,0:21:29.05,0:21:31.97,Main,Rimuru,0000,0000,0000,,will earn the right to challenge me!
+Dialogue: 0,0:21:35.30,0:21:39.47,Italics,Rimuru,0000,0000,0000,,And so the revealing of our \Ndungeon ended in success.
+Dialogue: 0,0:21:41.79,0:21:43.86,Italics,Rimuru,0000,0000,0000,,On the last night of the \NNation's Opening Festival,
+Dialogue: 0,0:21:43.86,0:21:46.37,Italics,Rimuru,0000,0000,0000,,a grand soiree was held.
+Dialogue: 0,0:21:48.33,0:21:51.03,Italics,Rimuru,0000,0000,0000,,I'm just glad everyone's \Nbeing peaceful and friendly.
+Dialogue: 0,0:22:03.34,0:22:06.10,Italics,Rimuru,0000,0000,0000,,All shops in town were \Nopened up free of charge,
+Dialogue: 0,0:22:06.10,0:22:09.09,Italics,Rimuru,0000,0000,0000,,and the locals were joined by \Nmerchants, adventurers, and farmers
+Dialogue: 0,0:22:09.09,0:22:12.26,Italics,Rimuru,0000,0000,0000,,in a great feast of drink and song.
+Dialogue: 0,0:22:14.52,0:22:18.52,Italics,Rimuru,0000,0000,0000,,Humans and monsters sang \Nand danced together as equals.
+Dialogue: 0,0:22:19.94,0:22:22.54,Italics,Rimuru,0000,0000,0000,,I wish this peace could last forever.
+Dialogue: 0,0:22:24.86,0:22:27.86,Italics,Rimuru,0000,0000,0000,,With the festival over, \NI feel a little sad.
+Dialogue: 0,0:22:28.13,0:22:30.99,Italics,Rimuru,0000,0000,0000,,It seems like a shame \Nto let this all come to an end.
+Dialogue: 0,0:22:33.04,0:22:37.28,Italics,Rimuru,0000,0000,0000,,But there's a lot of work \Nwaiting for us all tomorrow.
+Dialogue: 0,0:22:40.66,0:22:44.81,Italics,Rimuru,0000,0000,0000,,The next morning, \NI had one big job left to do.
+Dialogue: 0,0:22:45.86,0:22:49.84,Italics,Rimuru,0000,0000,0000,,Yes, today is the day we \Nhave to pay everyone.
+Dialogue: 0,0:24:25.20,0:24:27.49,Italics_Top,Raphael,0000,0000,0000,,Next time, "After the Festival."
+Dialogue: 0,0:24:25.94,0:24:29.94,Next_Ep_Title,Title,0000,0000,0000,,{\fad(925,0)\c&HC2E1E4&\bord0\u1}After{\u0} {\bord2\c&H071046&}the Festival
+
+ 
